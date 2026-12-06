@@ -1,0 +1,7 @@
+# 她自己的日记与「我是谁」。
+# 文件落在 serene/state 下（日记 diary/，自述 self.md，旧版 self-history/）。
+# 只给她自己读：平时不注入上下文，她想看才调 diary_recent / self_read。
+- insert:
+    - id: feiyu-diary
+      name: feiyu-diary
+      # rootDir 默认 serene/state（按安装位置推导）；要改再写 config.rootDir。

@@ -1,0 +1,14 @@
+# 鱼的读写围栏：她自己的东西随便看随便写，别的地方物理上打不开。
+#
+# 根由插件按 paths.mjs 推导，不用在这里写死：
+#   读：FeiyuProject、serene、skills
+#   写：notes / media / logs（代码、插件、脚本、依赖、data 一律只读）
+#
+# skills 必须在读的名单里：AGENTS.md 让她「要用哪条就去读 skills\<名字>.md」，
+# 少了这一条，她读技能说明书会直接报「没有读权限」——技能表等于摆设。
+# 只读不写：技能文件由主人改，她自己不该动手改自己的说明书。
+- insert:
+    - id: feiyu-fence
+      name: feiyu-fence
+      # 想固定根再写 config：cwd / readRoots / writeRoots / writeDenied（绝对路径）。
+      # 留空就是「程序装在哪，围栏就在哪」，换机器不用改配置。

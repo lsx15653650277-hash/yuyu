@@ -1,0 +1,55 @@
+# User data and credentials
+**/data/
+**/logs/
+**/media/
+**/notes/
+DSH_HOME/
+serene/state*/
+**/wechatauto_db/
+**/wechatauto_logs/
+**/fastembed_cache/
+**/cookies*
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.db*
+*.sqlite*
+*.log
+*.jsonl
+*.pid
+*.bak
+*.orig
+
+# Interrupted-write leftovers and test temp dirs (2026-12-06 audit)
+# 例：FeiyuProject/feiyu/.home.py.<pid>.<uuid>.tmpdir/home.py.tmp、
+#     FeiyuProject/vendor/dsh-serene/test/.tmp/ —— 原规则都挡不住，会被提交。
+*.tmp
+*.tmpdir/
+**/.tmp/
+# DSH 会话转储（scripts/reframe_session.py 读的就是 session.v4.jsonl.zstd）
+*.zst
+*.zstd
+# 状态备份目录（除 serene/state* 外，防止别处的备份被带进来）
+**/state-backup*/
+
+# Installed or generated files never belong in source control
+Python312/
+**/.venv*/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.pyd
+*.onnx
+*.zip
+build/
+dist/
+tmp/
+installed-files.json
+runtime-versions.json
+.vscode/
+.idea/
+.DS_Store

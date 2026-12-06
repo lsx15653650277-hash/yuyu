@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-douyin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "鱼的抖音文字阅读：只读目录、限额读图、深读正文与评论。写操作一概没有。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "给鱼一只表：她自己花了多少 token、折合多少钱。只统计 feiyu- 会话，不推算余额。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# 运行数据 —— 绝不提交
+data/
+logs/
+media/
+notes/
+tmp/
+wechatauto_db/
+wechatauto_logs/
+fastembed_cache/
+.venv-mem/
+
+# 配置和密钥
+data/model.json
+data/model.patch.yml
+data/model.test.patch.yml
+data/helper.token
+data/secrets/
+*.key
+*.token
+
+# 运行时产物
+*.log
+*.pid
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# 编辑器
+.vscode/
+.idea/
+*.swp

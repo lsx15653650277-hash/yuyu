@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-tidy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "她整理自己的对话记忆：提交理由 + 保留清单 + 第一人称摘要，等主人两次同意。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

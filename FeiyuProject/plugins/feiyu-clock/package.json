@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-clock",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "给鱼一只她自己的闹钟：多久醒一次由她定，不由代码定。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

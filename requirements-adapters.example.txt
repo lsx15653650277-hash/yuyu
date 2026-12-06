@@ -1,0 +1,3 @@
+# 部署脚本使用的适配版本。pywin32 也会安装，版本未固定。
+deepseek-harness-sdk==0.2.2rc2
+wechatauto-replica==1.2.10

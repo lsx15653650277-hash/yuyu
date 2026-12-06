@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-diary",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "她自己的日记与自我叙事：写在 serene/state 下，只给她自己读。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

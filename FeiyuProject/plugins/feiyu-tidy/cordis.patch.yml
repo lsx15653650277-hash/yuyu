@@ -1,0 +1,6 @@
+# 她自己整理记忆。
+# 只写 data/tidy 下的文件；真正替换上下文是桥接/组装层的事，插件不碰。
+- insert:
+    - id: feiyu-tidy
+      name: feiyu-tidy
+      config: {}

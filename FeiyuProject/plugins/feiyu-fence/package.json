@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-fence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "给鱼的读写围栏：她自己的东西随便看随便写，别的地方物理上打不开。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

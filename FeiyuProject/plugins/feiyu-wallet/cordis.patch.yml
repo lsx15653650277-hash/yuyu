@@ -1,0 +1,8 @@
+# 鱼的钱包插件：只读账本、只注册一个查询工具。
+# 账本由 Python 侧（feiyu/wallet.py）在每次模型请求后追加写入。
+- insert:
+    - id: feiyu-wallet
+      name: feiyu-wallet
+      config:
+        # 账本默认 FeiyuProject/data/wallet.jsonl，按安装位置推导。
+        cnyRate: 7.2

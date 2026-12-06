@@ -1,0 +1,7 @@
+# 鱼的闹钟：她自己决定多久醒一次。
+# 状态写在 data/awake.json，Python 侧（feiyu/bridge.py）按时来叫醒她。
+- insert:
+    - id: feiyu-clock
+      name: feiyu-clock
+      config:
+        defaultMinutes: 90

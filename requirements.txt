@@ -1,0 +1,6 @@
+# Base dependencies; adapter packages are deliberately separate.
+Pillow>=10,<14
+psutil>=5.9,<8
+PyYAML>=6,<7
+zstandard>=0.22,<1
+engrava==0.7.2

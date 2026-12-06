@@ -1,0 +1,16 @@
+{
+  "name": "feiyu-context",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "核心区的显示层：把 data/context/core.json 挂进系统提示，让她自己改自己。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

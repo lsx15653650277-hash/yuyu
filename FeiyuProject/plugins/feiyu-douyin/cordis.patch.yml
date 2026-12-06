@@ -1,0 +1,10 @@
+# 鱼的抖音阅读插件：四个工具，都只读。
+# 真正的逻辑在 Python 侧（feiyu/douyin），这里只递参数、收回话。
+# 注意：抖音采集器（vendor/douyin）不随开源包发布，预览版里这套工具默认不可用。
+- insert:
+    - id: feiyu-douyin
+      name: feiyu-douyin
+      config:
+        # 扫描要翻好几页，给足时间；单件深读远用不了这么久。
+        timeoutMs: 120000
+        # pythonPath / projectRoot / logPath 都按安装位置推导，不用写。

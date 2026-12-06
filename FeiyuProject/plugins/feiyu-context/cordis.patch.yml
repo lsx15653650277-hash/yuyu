@@ -1,0 +1,5 @@
+# 核心区：40 条，放进系统提示，压缩从结构上碰不到。
+- insert:
+    - id: feiyu-context
+      name: feiyu-context
+      config: {}
